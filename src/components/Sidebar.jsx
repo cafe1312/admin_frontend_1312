@@ -10,7 +10,11 @@ import {
   Users,
   Settings as SettingsIcon,
   LogOut,
-  ChevronRight
+  ChevronRight,
+  Disc,
+  Utensils,
+  LayoutGrid,
+  Sparkles
 } from 'lucide-react';
 import api from '../utils/api';
 
@@ -24,6 +28,10 @@ export default function Sidebar({ isOpen, toggleSidebar }) {
     { name: 'Categories', path: '/categories', icon: List },
     { name: 'Coupons', path: '/coupons', icon: Tag },
     { name: 'Customers', path: '/customers', icon: Users },
+    { name: 'Disk Items', path: '/storefront/disk', icon: Disc },
+    { name: 'Inside Our Kitchen', path: '/storefront/kitchen', icon: Utensils },
+    { name: 'Popular Categories', path: '/storefront/categories', icon: LayoutGrid },
+    { name: 'Signature Creations', path: '/storefront/signatures', icon: Sparkles },
     { name: 'Settings', path: '/settings', icon: SettingsIcon },
   ];
 
@@ -44,7 +52,7 @@ export default function Sidebar({ isOpen, toggleSidebar }) {
 
       {/* Sidebar Panel */}
       <aside
-        className={`fixed top-0 bottom-0 left-0 z-30 w-64 bg-adminDark text-background p-6 flex flex-col justify-between transition-transform duration-300 border-r border-primary/5 lg:translate-x-0 ${
+        className={`fixed top-0 bottom-0 left-0 z-30 w-64 bg-adminDark text-background p-6 flex flex-col justify-between overflow-y-auto transition-transform duration-300 border-r border-primary/5 lg:translate-x-0 ${
           isOpen ? 'translate-x-0' : '-translate-x-full'
         }`}
       >

@@ -1,7 +1,8 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useCallback } from 'react';
 import api from '../utils/api';
+import { loadOrders, saveOrderStatus } from '../utils/orderData';
 import Spinner from '../components/Spinner';
-import { ShoppingBag, ChevronRight, User, Phone, Check, RefreshCw, XCircle, Download, Trash2, Printer } from 'lucide-react';
+import { ChevronRight, User, Phone, Check, RefreshCw, XCircle, Trash2, Printer } from 'lucide-react';
 
 const formatFontSize = (size) => {
   if (!size) return '';
@@ -12,49 +13,10 @@ const formatFontSize = (size) => {
   return trimmed;
 };
 
-const SEED_ORDERS = [
-  {
-    id: 1045,
-    createdAt: new Date().toISOString(),
-    totalAmount: 14.50,
-    paymentMethod: 'UPI',
-    paymentStatus: 'PAID',
-    status: 'PENDING',
-    customer: { name: 'Alice Smith', phone: '+1 456 7890' },
-    items: [
-      { id: 1, quantity: 2, price: 3.80, product: { name: 'Cafe Latte' } },
-      { id: 2, quantity: 1, price: 6.90, product: { name: 'Gourmet Club Sandwich' } }
-    ]
-  },
-  {
-    id: 1044,
-    createdAt: new Date(Date.now() - 30 * 60 * 1000).toISOString(),
-    totalAmount: 8.90,
-    paymentMethod: 'CASH',
-    paymentStatus: 'PENDING',
-    status: 'PREPARING',
-    customer: { name: 'Bob Johnson', phone: '+1 654 3210' },
-    items: [
-      { id: 3, quantity: 1, price: 8.90, product: { name: '1312 Signature Burger' } }
-    ]
-  },
-  {
-    id: 1043,
-    createdAt: new Date(Date.now() - 60 * 60 * 1000).toISOString(),
-    totalAmount: 5.50,
-    paymentMethod: 'CARD',
-    paymentStatus: 'PAID',
-    status: 'READY',
-    customer: { name: 'Charlie Rose', phone: '+1 987 6543' },
-    items: [
-      { id: 4, quantity: 1, price: 5.50, product: { name: 'Tiramisu Classic' } }
-    ]
-  }
-];
-
 export default function Orders() {
   const [orders, setOrders] = useState([]);
   const [loading, setLoading] = useState(true);
+  const [error, setError] = useState('');
   const [statusFilter, setStatusFilter] = useState('ALL');
   const [selectedOrder, setSelectedOrder] = useState(null);
   const [cancelTimeLeft, setCancelTimeLeft] = useState(0);
@@ -101,79 +63,40 @@ export default function Orders() {
     return () => clearInterval(timer);
   }, [selectedOrder]);
 
-  const fetchOrders = async () => {
+  const fetchOrders = useCallback(async () => {
     try {
-      const res = await api.get('/orders');
-      if (res.success && res.orders) {
-        setOrders(res.orders);
-      } else {
-        setOrders(SEED_ORDERS);
-      }
+      const latestOrders = await loadOrders(api);
+      setOrders(latestOrders);
+      setSelectedOrder(current => current ? latestOrders.find(order => order.id === current.id) || null : null);
+      setError('');
     } catch (err) {
-      console.warn('API error fetching orders, using seed dashboard');
-      setOrders(SEED_ORDERS);
+      setOrders([]);
+      setSelectedOrder(null);
+      setError(err.message || 'Orders could not be loaded. Please try again.');
     } finally {
       setLoading(false);
     }
-  };
-
+  }, []);
 
   useEffect(() => {
     fetchOrders();
-    
-    // Auto poll orders for a real-time admin experience
-    const interval = setInterval(() => {
-      fetchOrders();
-    }, 3000);
-
+    const interval = setInterval(fetchOrders, 3000);
     return () => clearInterval(interval);
-  }, []);
+  }, [fetchOrders]);
 
-  const handleUpdateStatus = async (orderId, newStatus) => {
+  const updateOrder = async (orderId, changes) => {
+    setError('');
     try {
-      const res = await api.put(`/orders/${orderId}/status`, { status: newStatus });
-      if (res.success) {
-        setOrders(orders.map(o => o.id === orderId ? { ...o, status: newStatus } : o));
-        if (selectedOrder?.id === orderId) {
-          setSelectedOrder({ ...selectedOrder, status: newStatus });
-        }
-      } else {
-        // mock bypass
-        setOrders(orders.map(o => o.id === orderId ? { ...o, status: newStatus } : o));
-        if (selectedOrder?.id === orderId) {
-          setSelectedOrder({ ...selectedOrder, status: newStatus });
-        }
-      }
+      const updated = await saveOrderStatus(api, orderId, changes);
+      setOrders(current => current.map(order => order.id === orderId ? { ...order, ...updated } : order));
+      setSelectedOrder(current => current?.id === orderId ? { ...current, ...updated } : current);
     } catch (err) {
-      setOrders(orders.map(o => o.id === orderId ? { ...o, status: newStatus } : o));
-      if (selectedOrder?.id === orderId) {
-        setSelectedOrder({ ...selectedOrder, status: newStatus });
-      }
+      setError(err.message || 'The order was not updated. Please try again.');
     }
   };
 
-  const handleUpdatePaymentStatus = async (orderId, newPaymentStatus) => {
-    try {
-      const res = await api.put(`/orders/${orderId}/status`, { paymentStatus: newPaymentStatus });
-      if (res.success) {
-        setOrders(orders.map(o => o.id === orderId ? { ...o, paymentStatus: newPaymentStatus } : o));
-        if (selectedOrder?.id === orderId) {
-          setSelectedOrder({ ...selectedOrder, paymentStatus: newPaymentStatus });
-        }
-      } else {
-        // mock bypass
-        setOrders(orders.map(o => o.id === orderId ? { ...o, paymentStatus: newPaymentStatus } : o));
-        if (selectedOrder?.id === orderId) {
-          setSelectedOrder({ ...selectedOrder, paymentStatus: newPaymentStatus });
-        }
-      }
-    } catch (err) {
-      setOrders(orders.map(o => o.id === orderId ? { ...o, paymentStatus: newPaymentStatus } : o));
-      if (selectedOrder?.id === orderId) {
-        setSelectedOrder({ ...selectedOrder, paymentStatus: newPaymentStatus });
-      }
-    }
-  };
+  const handleUpdateStatus = (orderId, status) => updateOrder(orderId, { status });
+  const handleUpdatePaymentStatus = (orderId, paymentStatus) => updateOrder(orderId, { paymentStatus });
 
   const handleDeleteOrder = async () => {
     if (!selectedOrder) return;
@@ -190,7 +113,7 @@ export default function Orders() {
       } else {
         alert(res.message || 'Failed to delete order.');
       }
-    } catch (err) {
+    } catch {
       alert('Error deleting order.');
     }
   };
@@ -571,8 +494,13 @@ export default function Orders() {
     statusFilter === 'ALL' ? true : o.status === statusFilter
   );
 
+  if (loading) return <Spinner />;
+
   return (
     <div className="space-y-6">
+      {error && <div role="alert" className="rounded-xl border border-red-200 bg-red-50 p-4 text-sm text-red-800">
+        {error} <button onClick={fetchOrders} className="ml-2 font-bold underline">Retry loading orders</button>
+      </div>}
       {/* Filters bar */}
       <div className="flex flex-wrap gap-2 bg-white p-3 border border-primary/10 rounded-2xl shadow-sm">
         {['ALL', 'PENDING', 'PREPARING', 'READY', 'COMPLETED', 'CANCELLED'].map((s) => (

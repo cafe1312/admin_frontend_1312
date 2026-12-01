@@ -1,7 +1,7 @@
 import React from 'react';
 import { Menu, User } from 'lucide-react';
 
-export default function Navbar({ toggleSidebar, title = "Dashboard", audioState }) {
+export default function Navbar({ toggleSidebar, title = "Dashboard" }) {
   const user = JSON.parse(localStorage.getItem('1312_admin_user') || '{"username":"Admin"}');
 
   return (

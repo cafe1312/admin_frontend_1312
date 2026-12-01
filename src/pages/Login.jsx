@@ -41,7 +41,8 @@ export default function Login() {
         setError(res.message || 'Invalid credentials.');
       }
     } catch (err) {
-      setError(err.message || 'Connection to authentication server failed. Please try again.');
+      console.error('Login connection failed:', err);
+      setError('Connection to authentication server failed. Please try again.');
     } finally {
       setLoading(false);
     }
@@ -61,7 +62,7 @@ export default function Login() {
         </div>
 
         {/* Form */}
-        <form onSubmit={handleSubmit} className="space-y-4">
+        <form onSubmit={handleSubmit} autoComplete="off" className="space-y-4">
           <div className="space-y-1.5">
             <label className="text-[10px] font-bold text-cafeDark/60 uppercase tracking-widest">Username</label>
             <div className="relative">
@@ -69,6 +70,7 @@ export default function Login() {
                 type="text"
                 name="username"
                 required
+                autoComplete="off"
                 placeholder="Enter your username"
                 value={formData.username}
                 onChange={handleChange}
@@ -85,7 +87,8 @@ export default function Login() {
                 type="password"
                 name="password"
                 required
-                placeholder="••••••"
+                autoComplete="new-password"
+                placeholder="Enter your password"
                 value={formData.password}
                 onChange={handleChange}
                 className="w-full h-11 pl-11 pr-4 bg-background border border-primary/20 rounded-2xl text-sm focus:border-primary focus:outline-none placeholder:text-cafeDark/30"

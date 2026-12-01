@@ -3,17 +3,10 @@ import api from '../utils/api';
 import Spinner from '../components/Spinner';
 import { Plus, Search, Edit2, Trash2, Eye, EyeOff, X, ArrowLeft, ArrowRight } from 'lucide-react';
 
-const SEED_CATEGORIES = [
-  { id: 1, name: 'Coffee' },
-  { id: 2, name: 'Tea' },
-  { id: 3, name: 'Cold Coffee' },
-];
+import menuSnapshot from '../data/menuSnapshot.json';
 
-const SEED_PRODUCTS = [
-  { id: 1, name: 'Espresso Single', price: 2.50, description: 'Rich, bold, and intense single shot of espresso.', available: true, categoryId: 1, category: { name: 'Coffee' }, image: 'https://images.unsplash.com/photo-1510707577719-fa7c18305222?w=100&auto=format&fit=crop' },
-  { id: 2, name: 'Cafe Latte', price: 3.80, description: 'Double shot of espresso with steamed milk.', available: true, categoryId: 1, category: { name: 'Coffee' }, image: 'https://images.unsplash.com/photo-1541167760496-1628856ab772?w=100&auto=format&fit=crop' },
-  { id: 3, name: 'Cappuccino', price: 3.80, description: 'Classic espresso with steamed milk and deep foam.', available: false, categoryId: 1, category: { name: 'Coffee' }, image: 'https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=100&auto=format&fit=crop' },
-];
+const SEED_CATEGORIES = menuSnapshot.categories;
+const SEED_PRODUCTS = menuSnapshot.products;
 
 export default function Products() {
   const [products, setProducts] = useState([]);
@@ -60,7 +53,7 @@ export default function Products() {
       } else {
         setCategories(SEED_CATEGORIES);
       }
-    } catch (err) {
+    } catch {
       console.warn('API connection failed, falling back to mock lists');
       setProducts(SEED_PRODUCTS);
       setCategories(SEED_CATEGORIES);
@@ -71,6 +64,13 @@ export default function Products() {
 
   useEffect(() => {
     loadData();
+    const interval = setInterval(loadData, 15000);
+    const onFocus = () => loadData();
+    window.addEventListener('focus', onFocus);
+    return () => {
+      clearInterval(interval);
+      window.removeEventListener('focus', onFocus);
+    };
   }, []);
 
   // Filter products
@@ -175,7 +175,7 @@ export default function Products() {
           products.map((p) => (p.id === product.id ? { ...p, available: updatedAvailable } : p))
         );
       }
-    } catch (err) {
+    } catch {
       setProducts(
         products.map((p) => (p.id === product.id ? { ...p, available: updatedAvailable } : p))
       );
@@ -191,7 +191,7 @@ export default function Products() {
       } else {
         setProducts(products.filter((p) => p.id !== confirmDeleteProduct.id));
       }
-    } catch (err) {
+    } catch {
       setProducts(products.filter((p) => p.id !== confirmDeleteProduct.id));
     } finally {
       setConfirmDeleteProduct(null);

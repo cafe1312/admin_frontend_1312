@@ -33,7 +33,7 @@ export default function Categories() {
       } else {
         setCategories(SEED_CATEGORIES);
       }
-    } catch (err) {
+    } catch {
       console.warn('API error, using seed categories');
       setCategories(SEED_CATEGORIES);
     } finally {
@@ -43,6 +43,13 @@ export default function Categories() {
 
   useEffect(() => {
     loadCategories();
+    const interval = setInterval(loadCategories, 15000);
+    const onFocus = () => loadCategories();
+    window.addEventListener('focus', onFocus);
+    return () => {
+      clearInterval(interval);
+      window.removeEventListener('focus', onFocus);
+    };
   }, []);
 
   const handleOpenAddModal = () => {
@@ -120,7 +127,7 @@ export default function Categories() {
       } else {
         setCategories(categories.filter((c) => c.id !== confirmDeleteCat.id));
       }
-    } catch (err) {
+    } catch {
       setCategories(categories.filter((c) => c.id !== confirmDeleteCat.id));
     } finally {
       setConfirmDeleteCat(null);

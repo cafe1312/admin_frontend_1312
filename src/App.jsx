@@ -1,16 +1,19 @@
-import React, { useState, useEffect } from 'react';
-import { BrowserRouter as Router, Routes, Route, Navigate, useLocation, useNavigate } from 'react-router-dom';
+import React, { useState, useEffect, lazy, Suspense } from 'react';
+import { BrowserRouter as Router, Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import api from './utils/api';
 import Sidebar from './components/Sidebar';
+import Spinner from './components/Spinner';
 import Header from './components/Navbar';
 import Login from './pages/Login';
-import Dashboard from './pages/Dashboard';
-import Products from './pages/Products';
-import Categories from './pages/Categories';
-import Orders from './pages/Orders';
-import Coupons from './pages/Coupons';
-import Customers from './pages/Customers';
-import Settings from './pages/Settings';
+const Dashboard = lazy(() => import('./pages/Dashboard'));
+const Products = lazy(() => import('./pages/Products'));
+const Categories = lazy(() => import('./pages/Categories'));
+const Orders = lazy(() => import('./pages/Orders'));
+const Coupons = lazy(() => import('./pages/Coupons'));
+const Customers = lazy(() => import('./pages/Customers'));
+const Settings = lazy(() => import('./pages/Settings'));
+const StorefrontEditor = lazy(() => import('./pages/StorefrontEditor'));
+import InstallAppPrompt from './components/InstallAppPrompt';
 
 // Route Guard Component
 function RequireAuth({ children }) {
@@ -94,7 +97,7 @@ const stopRinging = () => {
   if (ringAudioCtx) {
     try {
       ringAudioCtx.close();
-    } catch (e) {}
+    } catch {}
     ringAudioCtx = null;
   }
 };
@@ -119,13 +122,8 @@ function AdminLayout() {
   const toggleSidebar = () => setSidebarOpen(!sidebarOpen);
 
   useEffect(() => {
-    audio.src = CAFE_TRACKS[trackIndex].url;
-    if (isPlaying) {
-      audio.play().catch(err => console.log('Audio autoplay blocked:', err));
-    }
-  }, [trackIndex]);
-
-  useEffect(() => {
+    const source = CAFE_TRACKS[trackIndex].url;
+    if (audio.src !== source) audio.src = source;
     if (isPlaying) {
       audio.play().catch(err => {
         console.log('Audio play blocked:', err);
@@ -134,14 +132,12 @@ function AdminLayout() {
     } else {
       audio.pause();
     }
-  }, [isPlaying]);
+  }, [audio, trackIndex, isPlaying]);
 
-  useEffect(() => {
-    return () => {
-      audio.pause();
-      stopRinging();
-    };
-  }, []);
+  useEffect(() => () => {
+    audio.pause();
+    stopRinging();
+  }, [audio]);
 
   // Poll for new orders globally and check PENDING status
   useEffect(() => {
@@ -199,6 +195,14 @@ function AdminLayout() {
         return 'Promos & Coupons';
       case '/customers':
         return 'Customer Database';
+      case '/storefront/disk':
+        return 'Edit Disk Items';
+      case '/storefront/kitchen':
+        return 'Edit Inside Our Kitchen';
+      case '/storefront/categories':
+        return 'Popular Categories';
+      case '/storefront/signatures':
+        return 'Signature Creations';
       case '/settings':
         return 'Cafe Settings';
       default:
@@ -227,16 +231,20 @@ function AdminLayout() {
         )}
 
         <main className="flex-grow p-6">
-          <Routes>
+          <Suspense fallback={<Spinner />}><Routes>
             <Route path="/" element={<Dashboard />} />
             <Route path="/products" element={<Products />} />
             <Route path="/categories" element={<Categories />} />
             <Route path="/orders" element={<Orders />} />
             <Route path="/coupons" element={<Coupons />} />
             <Route path="/customers" element={<Customers />} />
+            <Route path="/storefront/disk" element={<StorefrontEditor section="disk" />} />
+            <Route path="/storefront/kitchen" element={<StorefrontEditor section="kitchen" />} />
+            <Route path="/storefront/categories" element={<StorefrontEditor section="categories" />} />
+            <Route path="/storefront/signatures" element={<StorefrontEditor section="signatures" />} />
             <Route path="/settings" element={<Settings />} />
             <Route path="*" element={<Navigate to="/" replace />} />
-          </Routes>
+          </Routes></Suspense>
         </main>
       </div>
     </div>
@@ -246,7 +254,8 @@ function AdminLayout() {
 export default function App() {
   return (
     <Router>
-      <Routes>
+      <InstallAppPrompt />
+      <Suspense fallback={<Spinner />}><Routes>
         <Route path="/login" element={<Login />} />
         <Route
           path="/*"
@@ -256,7 +265,7 @@ export default function App() {
             </RequireAuth>
           }
         />
-      </Routes>
+      </Routes></Suspense>
     </Router>
   );
 }

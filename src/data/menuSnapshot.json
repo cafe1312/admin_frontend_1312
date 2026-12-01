@@ -1,0 +1,1919 @@
+{
+  "categories": [
+    {
+      "id": 76,
+      "name": "Mocktails",
+      "image": "/menu/mocktails.jpg",
+      "availableFrom": null,
+      "availableTo": null
+    },
+    {
+      "id": 77,
+      "name": "Shakes",
+      "image": "/menu/shakes.jpg",
+      "availableFrom": null,
+      "availableTo": null
+    },
+    {
+      "id": 78,
+      "name": "Meals",
+      "image": "/menu/meals.jpg",
+      "availableFrom": null,
+      "availableTo": null
+    },
+    {
+      "id": 79,
+      "name": "Bites",
+      "image": "/menu/bites.jpg",
+      "availableFrom": null,
+      "availableTo": null
+    },
+    {
+      "id": 80,
+      "name": "Momos",
+      "image": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=700&auto=format&fit=crop&q=80",
+      "availableFrom": null,
+      "availableTo": null
+    },
+    {
+      "id": 81,
+      "name": "Sandwiches",
+      "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=700&auto=format&fit=crop&q=80",
+      "availableFrom": null,
+      "availableTo": null
+    },
+    {
+      "id": 82,
+      "name": "Pizza",
+      "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=700&auto=format&fit=crop&q=80",
+      "availableFrom": null,
+      "availableTo": null
+    },
+    {
+      "id": 83,
+      "name": "Burgers",
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700&auto=format&fit=crop&q=80",
+      "availableFrom": null,
+      "availableTo": null
+    },
+    {
+      "id": 84,
+      "name": "Broasted Chicken",
+      "image": "https://images.unsplash.com/photo-1562967914-608f82629710?w=700&auto=format&fit=crop&q=80",
+      "availableFrom": null,
+      "availableTo": null
+    },
+    {
+      "id": 85,
+      "name": "Buckets",
+      "image": "https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?w=700&auto=format&fit=crop&q=80",
+      "availableFrom": null,
+      "availableTo": null
+    },
+    {
+      "id": 86,
+      "name": "Shawarma",
+      "image": "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=700&auto=format&fit=crop&q=80",
+      "availableFrom": null,
+      "availableTo": null
+    }
+  ],
+  "products": [
+    {
+      "id": 417,
+      "name": "Minty Mojito",
+      "description": "Refreshing blend of fresh mint, lime, and sparkling soda.",
+      "price": 59.0,
+      "image": "/menu/collection/minty-mojito.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 76,
+      "category": {
+        "id": 76,
+        "name": "Mocktails",
+        "image": "/menu/mocktails.jpg",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 418,
+      "name": "Green Apple Mojito",
+      "description": "Crisp green apple cooler muddled with mint and lime.",
+      "price": 59.0,
+      "image": "/menu/collection/green-apple-mojito.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 76,
+      "category": {
+        "id": 76,
+        "name": "Mocktails",
+        "image": "/menu/mocktails.jpg",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 419,
+      "name": "Ocean Breeze",
+      "description": "Chilled blue curacao citrus spritz over crushed ice.",
+      "price": 69.0,
+      "image": "/menu/collection/ocean-breeze.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 76,
+      "category": {
+        "id": 76,
+        "name": "Mocktails",
+        "image": "/menu/mocktails.jpg",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 420,
+      "name": "Spicy Guava",
+      "description": "Pink guava mocktail with a tangy chilli-salt rim.",
+      "price": 89.0,
+      "image": "/menu/collection/spicy-guava.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 76,
+      "category": {
+        "id": 76,
+        "name": "Mocktails",
+        "image": "/menu/mocktails.jpg",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 421,
+      "name": "Thirsty Watermelon",
+      "description": "Sweet crushed watermelon cooler with fresh mint.",
+      "price": 99.0,
+      "image": "/menu/collection/thirsty-watermelon.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 76,
+      "category": {
+        "id": 76,
+        "name": "Mocktails",
+        "image": "/menu/mocktails.jpg",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 422,
+      "name": "Classic Cold Coffee",
+      "description": "Creamy café-style blended espresso and chilled milk.",
+      "price": 59.0,
+      "image": "/menu/collection/classic-cold-coffee.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 77,
+      "category": {
+        "id": 77,
+        "name": "Shakes",
+        "image": "/menu/shakes.jpg",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 423,
+      "name": "Strawberry Shake",
+      "description": "Thick creamy milkshake blended with sweet strawberries.",
+      "price": 69.0,
+      "image": "/menu/collection/strawberry-shake.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 77,
+      "category": {
+        "id": 77,
+        "name": "Shakes",
+        "image": "/menu/shakes.jpg",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 424,
+      "name": "Oreo Shake",
+      "description": "Rich chocolate milkshake blended with crunchy Oreo cookies.",
+      "price": 99.0,
+      "image": "/menu/collection/oreo-shake.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 77,
+      "category": {
+        "id": 77,
+        "name": "Shakes",
+        "image": "/menu/shakes.jpg",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 425,
+      "name": "KitKat Shake",
+      "description": "Indulgent chocolate shake blended with crisp KitKat wafers.",
+      "price": 119.0,
+      "image": "/menu/collection/kitkat-shake.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 77,
+      "category": {
+        "id": 77,
+        "name": "Shakes",
+        "image": "/menu/shakes.jpg",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 426,
+      "name": "Veg Meal",
+      "description": "Herb Chilli Burger + Salted Fries + Minty Mojito.",
+      "price": 199.0,
+      "image": "/menu/collection/veg-meal.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 78,
+      "category": {
+        "id": 78,
+        "name": "Meals",
+        "image": "/menu/meals.jpg",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 427,
+      "name": "Chicken Meal",
+      "description": "Classic Chicken Burger + Salted Fries + Minty Mojito.",
+      "price": 199.0,
+      "image": "/menu/collection/chicken-meal.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 78,
+      "category": {
+        "id": 78,
+        "name": "Meals",
+        "image": "/menu/meals.jpg",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 428,
+      "name": "French Fries",
+      "description": "Classic golden crispy salted potato fries.",
+      "price": 89.0,
+      "image": "/menu/collection/french-fries.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 79,
+      "category": {
+        "id": 79,
+        "name": "Bites",
+        "image": "/menu/bites.jpg",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 429,
+      "name": "Peri Peri Fries",
+      "description": "Crispy fries tossed in bold spicy peri peri seasoning.",
+      "price": 119.0,
+      "image": "/menu/collection/peri-peri-fries.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 79,
+      "category": {
+        "id": 79,
+        "name": "Bites",
+        "image": "/menu/bites.jpg",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 430,
+      "name": "BBQ Cheese Fries",
+      "description": "Golden fries topped with smoky BBQ glaze and melted cheese.",
+      "price": 129.0,
+      "image": "/menu/collection/bbq-cheese-fries.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 79,
+      "category": {
+        "id": 79,
+        "name": "Bites",
+        "image": "/menu/bites.jpg",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 431,
+      "name": "Cheesy Fries",
+      "description": "Hot crispy fries smothered in rich molten cheese sauce.",
+      "price": 139.0,
+      "image": "/menu/collection/cheesy-fries.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 79,
+      "category": {
+        "id": 79,
+        "name": "Bites",
+        "image": "/menu/bites.jpg",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 432,
+      "name": "Chicken Cheesy Fries",
+      "description": "Loaded fries topped with seasoned chicken and melted cheese.",
+      "price": 149.0,
+      "image": "/menu/collection/chicken-cheesy-fries.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 79,
+      "category": {
+        "id": 79,
+        "name": "Bites",
+        "image": "/menu/bites.jpg",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 433,
+      "name": "Fried Chicken Fries",
+      "description": "Crispy fries loaded with crunchy fried chicken bites.",
+      "price": 169.0,
+      "image": "/menu/collection/fried-chicken-fries.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 79,
+      "category": {
+        "id": 79,
+        "name": "Bites",
+        "image": "/menu/bites.jpg",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 434,
+      "name": "Veg Steam Momos (10 pcs)",
+      "description": "Steam Momos (10 pcs) — delicate veg dumplings with spicy red chutney.",
+      "price": 119.0,
+      "image": "/menu/collection/veg-steam-momos-10-pcs.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 80,
+      "category": {
+        "id": 80,
+        "name": "Momos",
+        "image": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 435,
+      "name": "Chicken Steam Momos (10 pcs)",
+      "description": "Steam Momos (10 pcs) — juicy minced chicken dumplings with spicy chutney.",
+      "price": 139.0,
+      "image": "/menu/collection/chicken-steam-momos-10-pcs.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 80,
+      "category": {
+        "id": 80,
+        "name": "Momos",
+        "image": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 436,
+      "name": "Paneer Steam Momos (10 pcs)",
+      "description": "Steam Momos (10 pcs) — spiced paneer-stuffed dumplings with house dip.",
+      "price": 149.0,
+      "image": "/menu/collection/paneer-steam-momos-10-pcs.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 80,
+      "category": {
+        "id": 80,
+        "name": "Momos",
+        "image": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 437,
+      "name": "Veg Peri Peri Fried Momos (10 pcs)",
+      "description": "Fried Peri Peri Momos (10 pcs) — crisp veg momos tossed in fiery peri peri.",
+      "price": 139.0,
+      "image": "/menu/collection/veg-peri-peri-fried-momos-10-pcs.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 80,
+      "category": {
+        "id": 80,
+        "name": "Momos",
+        "image": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 438,
+      "name": "Chicken Peri Peri Fried Momos (10 pcs)",
+      "description": "Fried Peri Peri Momos (10 pcs) — crispy chicken momos with peri peri dust.",
+      "price": 159.0,
+      "image": "/menu/collection/chicken-peri-peri-fried-momos-10-pcs.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 80,
+      "category": {
+        "id": 80,
+        "name": "Momos",
+        "image": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 439,
+      "name": "Paneer Peri Peri Fried Momos (10 pcs)",
+      "description": "Fried Peri Peri Momos (10 pcs) — golden paneer momos in spicy peri peri.",
+      "price": 169.0,
+      "image": "/menu/collection/paneer-peri-peri-fried-momos-10-pcs.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 80,
+      "category": {
+        "id": 80,
+        "name": "Momos",
+        "image": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 440,
+      "name": "Veg Kurkure Momos (10 pcs)",
+      "description": "Kurkure Momos (10 pcs) — ultra-crunchy breaded veg momos with dip.",
+      "price": 149.0,
+      "image": "/menu/collection/veg-kurkure-momos-10-pcs.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 80,
+      "category": {
+        "id": 80,
+        "name": "Momos",
+        "image": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 441,
+      "name": "Chicken Kurkure Momos (10 pcs)",
+      "description": "Kurkure Momos (10 pcs) — extra-crispy coated chicken momos.",
+      "price": 169.0,
+      "image": "/menu/collection/chicken-kurkure-momos-10-pcs.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 80,
+      "category": {
+        "id": 80,
+        "name": "Momos",
+        "image": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 442,
+      "name": "Paneer Kurkure Momos (10 pcs)",
+      "description": "Kurkure Momos (10 pcs) — crunchy golden paneer momos served hot.",
+      "price": 179.0,
+      "image": "/menu/collection/paneer-kurkure-momos-10-pcs.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 80,
+      "category": {
+        "id": 80,
+        "name": "Momos",
+        "image": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 443,
+      "name": "Veg Chutney Sandwich",
+      "description": "Veg Sandwiches — fresh cucumber, tomato, and house green mint chutney.",
+      "price": 79.0,
+      "image": "/menu/collection/veg-chutney-sandwich.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 81,
+      "category": {
+        "id": 81,
+        "name": "Sandwiches",
+        "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 444,
+      "name": "Cheese Corn Sandwich",
+      "description": "Veg Sandwiches — sweet golden corn and melted mozzarella.",
+      "price": 89.0,
+      "image": "/menu/collection/cheese-corn-sandwich.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 81,
+      "category": {
+        "id": 81,
+        "name": "Sandwiches",
+        "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 445,
+      "name": "Veg Grill Sandwich",
+      "description": "Veg Sandwiches — spiced veggies grilled crisp with butter.",
+      "price": 99.0,
+      "image": "/menu/collection/veg-grill-sandwich.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 81,
+      "category": {
+        "id": 81,
+        "name": "Sandwiches",
+        "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 446,
+      "name": "Veg Cheese Garlic Sandwich",
+      "description": "Veg Sandwiches — roasted garlic butter, veggies, and melted cheese.",
+      "price": 119.0,
+      "image": "/menu/collection/veg-cheese-garlic-sandwich.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 81,
+      "category": {
+        "id": 81,
+        "name": "Sandwiches",
+        "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 447,
+      "name": "Bombay Masala Sandwich",
+      "description": "Veg Sandwiches — classic Bombay spiced potato mash, chutney, and veggies.",
+      "price": 119.0,
+      "image": "/menu/collection/bombay-masala-sandwich.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 81,
+      "category": {
+        "id": 81,
+        "name": "Sandwiches",
+        "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 448,
+      "name": "Chipotle Chicken Sandwich",
+      "description": "Chicken Sandwiches — shredded chicken in smoky chipotle mayo.",
+      "price": 99.0,
+      "image": "/menu/collection/chipotle-chicken-sandwich.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 81,
+      "category": {
+        "id": 81,
+        "name": "Sandwiches",
+        "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 449,
+      "name": "Chicken Garlic Sandwich",
+      "description": "Chicken Sandwiches — savoury garlic-seasoned chicken and herbs.",
+      "price": 99.0,
+      "image": "/menu/collection/chicken-garlic-sandwich.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 81,
+      "category": {
+        "id": 81,
+        "name": "Sandwiches",
+        "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 450,
+      "name": "Chicken Tikka Sandwich",
+      "description": "Chicken Sandwiches — tandoori-spiced chicken tikka with mint mayo.",
+      "price": 119.0,
+      "image": "/menu/collection/chicken-tikka-sandwich.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 81,
+      "category": {
+        "id": 81,
+        "name": "Sandwiches",
+        "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 451,
+      "name": "Chicken Club Sandwich",
+      "description": "Chicken Sandwiches — triple-layered loaded chicken club sandwich.",
+      "price": 139.0,
+      "image": "/menu/collection/chicken-club-sandwich.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 81,
+      "category": {
+        "id": 81,
+        "name": "Sandwiches",
+        "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 452,
+      "name": "Melting Chicken Cheese Sandwich",
+      "description": "Chicken Sandwiches — tender chicken overflowing with molten cheese.",
+      "price": 159.0,
+      "image": "/menu/collection/melting-chicken-cheese-sandwich.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 81,
+      "category": {
+        "id": 81,
+        "name": "Sandwiches",
+        "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 453,
+      "name": "Extra Cheese (Sandwich Add-On)",
+      "description": "Sandwich Add-On — extra layer of melted cheese.",
+      "price": 20.0,
+      "image": "/menu/collection/extra-cheese-sandwich-add-on.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 81,
+      "category": {
+        "id": 81,
+        "name": "Sandwiches",
+        "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 454,
+      "name": "Extra Corn (Sandwich Add-On)",
+      "description": "Sandwich Add-On — extra sweet golden corn.",
+      "price": 20.0,
+      "image": "/menu/items/454-extra-corn-sandwich-add-on.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 81,
+      "category": {
+        "id": 81,
+        "name": "Sandwiches",
+        "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 455,
+      "name": "Extra Chicken (Sandwich Add-On)",
+      "description": "Sandwich Add-On — extra portion of seasoned chicken.",
+      "price": 30.0,
+      "image": "/menu/collection/extra-chicken-sandwich-add-on.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 81,
+      "category": {
+        "id": 81,
+        "name": "Sandwiches",
+        "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 456,
+      "name": "Extra Veggies (Sandwich Add-On)",
+      "description": "Sandwich Add-On — extra fresh garden veggies.",
+      "price": 30.0,
+      "image": "/menu/collection/extra-veggies-sandwich-add-on.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 81,
+      "category": {
+        "id": 81,
+        "name": "Sandwiches",
+        "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 457,
+      "name": "Margherita Pizza",
+      "description": "Veg Pizza — classic tomato base with melted mozzarella and basil.",
+      "price": 99.0,
+      "image": "/menu/collection/margherita-pizza.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 82,
+      "category": {
+        "id": 82,
+        "name": "Pizza",
+        "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 458,
+      "name": "Cheese Chilly Pizza",
+      "description": "Veg Pizza — fiery green chillies and generous mozzarella.",
+      "price": 119.0,
+      "image": "/menu/collection/cheese-chilly-pizza.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 82,
+      "category": {
+        "id": 82,
+        "name": "Pizza",
+        "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 459,
+      "name": "Golden Corn Pizza",
+      "description": "Veg Pizza — sweet golden corn kernels on a cheesy crust.",
+      "price": 139.0,
+      "image": "/menu/collection/golden-corn-pizza.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 82,
+      "category": {
+        "id": 82,
+        "name": "Pizza",
+        "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 460,
+      "name": "Fresh Farm Pizza",
+      "description": "Veg Pizza — bell peppers, onions, tomatoes, and crisp veggies.",
+      "price": 149.0,
+      "image": "/menu/collection/fresh-farm-pizza.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 82,
+      "category": {
+        "id": 82,
+        "name": "Pizza",
+        "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 461,
+      "name": "Exotic Mushroom Pizza (Chef's Special)",
+      "description": "Veg Pizza (Chef's Special) — herb-roasted mushrooms and rich mozzarella.",
+      "price": 159.0,
+      "image": "/menu/collection/exotic-mushroom-pizza-chef-s-special.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 82,
+      "category": {
+        "id": 82,
+        "name": "Pizza",
+        "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 462,
+      "name": "Veg Melting Cheese Pizza",
+      "description": "Veg Pizza — extra-indulgent molten cheese blend on crisp crust.",
+      "price": 179.0,
+      "image": "/menu/collection/veg-melting-cheese-pizza.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 82,
+      "category": {
+        "id": 82,
+        "name": "Pizza",
+        "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 463,
+      "name": "Paneer Tikka Pizza (Chef's Special)",
+      "description": "Veg Pizza (Chef's Special) — char-grilled paneer tikka, peppers, and onions.",
+      "price": 199.0,
+      "image": "/menu/collection/paneer-tikka-pizza-chef-s-special.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 82,
+      "category": {
+        "id": 82,
+        "name": "Pizza",
+        "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 464,
+      "name": "Classic Chicken Pizza",
+      "description": "Chicken Pizza — seasoned chicken chunks with mozzarella.",
+      "price": 139.0,
+      "image": "/menu/collection/classic-chicken-pizza.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 82,
+      "category": {
+        "id": 82,
+        "name": "Pizza",
+        "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 465,
+      "name": "Garlic Chicken Pizza",
+      "description": "Chicken Pizza — roasted garlic chicken and herbs.",
+      "price": 159.0,
+      "image": "/menu/collection/garlic-chicken-pizza.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 82,
+      "category": {
+        "id": 82,
+        "name": "Pizza",
+        "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 466,
+      "name": "Peri Peri Chicken Pizza",
+      "description": "Chicken Pizza — spicy peri peri chicken and red onions.",
+      "price": 159.0,
+      "image": "/menu/collection/peri-peri-chicken-pizza.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 82,
+      "category": {
+        "id": 82,
+        "name": "Pizza",
+        "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 467,
+      "name": "Tandoori Chicken Pizza",
+      "description": "Chicken Pizza — smoky tandoori chicken tikka and capsicum.",
+      "price": 179.0,
+      "image": "/menu/items/467-tandoori-chicken-pizza.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 82,
+      "category": {
+        "id": 82,
+        "name": "Pizza",
+        "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 468,
+      "name": "Melting Cheese Chicken Pizza",
+      "description": "Chicken Pizza — loaded chicken with double molten cheese.",
+      "price": 199.0,
+      "image": "/menu/collection/melting-cheese-chicken-pizza.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 82,
+      "category": {
+        "id": 82,
+        "name": "Pizza",
+        "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 469,
+      "name": "Customize Your Own Pizza (Half N Half)",
+      "description": "Half N Half Pizza — choose any two flavours from Veg or Chicken Pizza.",
+      "price": 239.0,
+      "image": "/menu/collection/customize-your-own-pizza-half-n-half.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 82,
+      "category": {
+        "id": 82,
+        "name": "Pizza",
+        "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 470,
+      "name": "Extra Paneer (Pizza Add-On)",
+      "description": "Pizza Add-On — extra spiced paneer cubes.",
+      "price": 30.0,
+      "image": "/menu/items/470-extra-paneer-pizza-add-on.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 82,
+      "category": {
+        "id": 82,
+        "name": "Pizza",
+        "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 471,
+      "name": "Extra Chicken (Pizza Add-On)",
+      "description": "Pizza Add-On — extra seasoned chicken topping.",
+      "price": 30.0,
+      "image": "/menu/collection/extra-chicken-pizza-add-on.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 82,
+      "category": {
+        "id": 82,
+        "name": "Pizza",
+        "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 472,
+      "name": "Extra Cheese (Pizza Add-On)",
+      "description": "Pizza Add-On — extra mozzarella cheese.",
+      "price": 30.0,
+      "image": "/menu/collection/extra-cheese-pizza-add-on.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 82,
+      "category": {
+        "id": 82,
+        "name": "Pizza",
+        "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 473,
+      "name": "Extra Veggies (Pizza Add-On)",
+      "description": "Pizza Add-On — extra bell peppers, onions, and veggies.",
+      "price": 30.0,
+      "image": "/menu/collection/extra-veggies-pizza-add-on.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 82,
+      "category": {
+        "id": 82,
+        "name": "Pizza",
+        "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 474,
+      "name": "Extra Corn (Pizza Add-On)",
+      "description": "Pizza Add-On — extra sweet golden corn.",
+      "price": 20.0,
+      "image": "/menu/items/474-extra-corn-pizza-add-on.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 82,
+      "category": {
+        "id": 82,
+        "name": "Pizza",
+        "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 475,
+      "name": "Extra Mushroom (Pizza Add-On)",
+      "description": "Pizza Add-On — extra sliced mushrooms.",
+      "price": 30.0,
+      "image": "/menu/items/475-extra-mushroom-pizza-add-on.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 82,
+      "category": {
+        "id": 82,
+        "name": "Pizza",
+        "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 476,
+      "name": "Veggie Burger",
+      "description": "Veg Burgers — crispy vegetable patty with lettuce and mayo.",
+      "price": 69.0,
+      "image": "/menu/collection/veggie-burger.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 83,
+      "category": {
+        "id": 83,
+        "name": "Burgers",
+        "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 477,
+      "name": "Herb Chilli Burger",
+      "description": "Veg Burgers — herb-spiced veg patty with zesty chilli sauce.",
+      "price": 89.0,
+      "image": "/menu/collection/herb-chilli-burger.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 83,
+      "category": {
+        "id": 83,
+        "name": "Burgers",
+        "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 478,
+      "name": "Veg Mexican Burger",
+      "description": "Veg Burgers — Mexican salsa, jalapeños, and crunchy veg patty.",
+      "price": 119.0,
+      "image": "/menu/collection/veg-mexican-burger.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 83,
+      "category": {
+        "id": 83,
+        "name": "Burgers",
+        "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 479,
+      "name": "Veg BBQ Burger",
+      "description": "Veg Burgers — smoky BBQ glazed veg patty with crisp slaw.",
+      "price": 129.0,
+      "image": "/menu/collection/veg-bbq-burger.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 83,
+      "category": {
+        "id": 83,
+        "name": "Burgers",
+        "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 480,
+      "name": "Double Cheese Burger (Chef's Special)",
+      "description": "Veg Burgers (Chef's Special) — double patty with double melted cheese.",
+      "price": 139.0,
+      "image": "/menu/collection/double-cheese-burger-chef-s-special.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 83,
+      "category": {
+        "id": 83,
+        "name": "Burgers",
+        "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 481,
+      "name": "Veg Jumbo Burger (Chef's Special)",
+      "description": "Veg Burgers (Chef's Special) — stacked jumbo veg burger with house sauce.",
+      "price": 159.0,
+      "image": "/menu/collection/veg-jumbo-burger-chef-s-special.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 83,
+      "category": {
+        "id": 83,
+        "name": "Burgers",
+        "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 482,
+      "name": "Classic Chicken Burger",
+      "description": "Fried Chicken Burgers — crispy chicken fillet with lettuce and mayo.",
+      "price": 89.0,
+      "image": "/menu/collection/classic-chicken-burger.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 83,
+      "category": {
+        "id": 83,
+        "name": "Burgers",
+        "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 483,
+      "name": "Chicken Spicy Burger",
+      "description": "Fried Chicken Burgers — fiery spiced crispy chicken burger.",
+      "price": 99.0,
+      "image": "/menu/collection/chicken-spicy-burger.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 83,
+      "category": {
+        "id": 83,
+        "name": "Burgers",
+        "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 484,
+      "name": "Mexican Chicken Burger",
+      "description": "Fried Chicken Burgers — crispy chicken with salsa and jalapeños.",
+      "price": 109.0,
+      "image": "/menu/collection/mexican-chicken-burger.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 83,
+      "category": {
+        "id": 83,
+        "name": "Burgers",
+        "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 485,
+      "name": "BBQ Chicken Burger",
+      "description": "Fried Chicken Burgers — crispy chicken glazed in smoky BBQ sauce.",
+      "price": 129.0,
+      "image": "/menu/collection/bbq-chicken-burger.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 83,
+      "category": {
+        "id": 83,
+        "name": "Burgers",
+        "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 486,
+      "name": "Tandoori Chicken Burger",
+      "description": "Fried Chicken Burgers — tandoori-spiced chicken with mint mayo.",
+      "price": 139.0,
+      "image": "/menu/collection/tandoori-chicken-burger.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 83,
+      "category": {
+        "id": 83,
+        "name": "Burgers",
+        "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 487,
+      "name": "Jumbo Chicken Burger (Chef's Special)",
+      "description": "Fried Chicken Burgers (Chef's Special) — towering double-crunch chicken burger.",
+      "price": 179.0,
+      "image": "/menu/collection/jumbo-chicken-burger-chef-s-special.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 83,
+      "category": {
+        "id": 83,
+        "name": "Burgers",
+        "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 488,
+      "name": "Extra Cheese (Burger Add-On)",
+      "description": "Burger Add-On — extra melted cheese slice.",
+      "price": 20.0,
+      "image": "/menu/collection/extra-cheese-burger-add-on.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 83,
+      "category": {
+        "id": 83,
+        "name": "Burgers",
+        "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 489,
+      "name": "Extra Chicken (Burger Add-On)",
+      "description": "Burger Add-On — extra crispy chicken fillet.",
+      "price": 30.0,
+      "image": "/menu/collection/extra-chicken-burger-add-on.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 83,
+      "category": {
+        "id": 83,
+        "name": "Burgers",
+        "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 490,
+      "name": "Extra Veg Patty (Burger Add-On)",
+      "description": "Burger Add-On — extra crispy veg patty.",
+      "price": 30.0,
+      "image": "/menu/collection/extra-veg-patty-burger-add-on.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 83,
+      "category": {
+        "id": 83,
+        "name": "Burgers",
+        "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 491,
+      "name": "Chicken Popcorn (12 pcs)",
+      "description": "12 pcs — bite-sized crispy golden seasoned chicken popcorn.",
+      "price": 119.0,
+      "image": "/menu/collection/chicken-popcorn-12-pcs.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 84,
+      "category": {
+        "id": 84,
+        "name": "Broasted Chicken",
+        "image": "https://images.unsplash.com/photo-1562967914-608f82629710?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 492,
+      "name": "Chicken Strips (3 pcs)",
+      "description": "3 pcs — tender, crunchy broasted chicken breast strips.",
+      "price": 120.0,
+      "image": "/menu/collection/chicken-strips-3-pcs.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 84,
+      "category": {
+        "id": 84,
+        "name": "Broasted Chicken",
+        "image": "https://images.unsplash.com/photo-1562967914-608f82629710?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 493,
+      "name": "Chicken Strips (6 pcs)",
+      "description": "6 pcs — shareable pack of crunchy broasted chicken strips.",
+      "price": 219.0,
+      "image": "/menu/collection/chicken-strips-6-pcs.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 84,
+      "category": {
+        "id": 84,
+        "name": "Broasted Chicken",
+        "image": "https://images.unsplash.com/photo-1562967914-608f82629710?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 494,
+      "name": "Chicken Drumstick (3 pcs)",
+      "description": "3 pcs — juicy broasted chicken drumsticks with crisp golden crust.",
+      "price": 179.0,
+      "image": "/menu/collection/chicken-drumstick-3-pcs.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 84,
+      "category": {
+        "id": 84,
+        "name": "Broasted Chicken",
+        "image": "https://images.unsplash.com/photo-1562967914-608f82629710?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 495,
+      "name": "Chicken Drumstick (6 pcs)",
+      "description": "6 pcs — family-size pack of crispy broasted drumsticks.",
+      "price": 349.0,
+      "image": "/menu/items/495-chicken-drumstick-6-pcs.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 84,
+      "category": {
+        "id": 84,
+        "name": "Broasted Chicken",
+        "image": "https://images.unsplash.com/photo-1562967914-608f82629710?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 496,
+      "name": "Chicken Wings (3 pcs)",
+      "description": "3 pcs — crispy, flavour-packed broasted hot wings.",
+      "price": 89.0,
+      "image": "/menu/collection/chicken-wings-3-pcs.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 84,
+      "category": {
+        "id": 84,
+        "name": "Broasted Chicken",
+        "image": "https://images.unsplash.com/photo-1562967914-608f82629710?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 497,
+      "name": "Chicken Wings (6 pcs)",
+      "description": "6 pcs — 6-piece pack of crispy broasted hot wings.",
+      "price": 179.0,
+      "image": "/menu/items/497-chicken-wings-6-pcs.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 84,
+      "category": {
+        "id": 84,
+        "name": "Broasted Chicken",
+        "image": "https://images.unsplash.com/photo-1562967914-608f82629710?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 498,
+      "name": "Budget Bucket",
+      "description": "1 Drumstick + 1 Strip + 1 Hot Wing.",
+      "price": 159.0,
+      "image": "/menu/collection/budget-bucket.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 85,
+      "category": {
+        "id": 85,
+        "name": "Buckets",
+        "image": "https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 499,
+      "name": "Small Bucket",
+      "description": "2 Drumsticks + 6 Strips + 6 Hot Wings.",
+      "price": 489.0,
+      "image": "/menu/collection/small-bucket.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 85,
+      "category": {
+        "id": 85,
+        "name": "Buckets",
+        "image": "https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 500,
+      "name": "Family Bucket",
+      "description": "4 Drumsticks + 12 Strips + 12 Hot Wings.",
+      "price": 899.0,
+      "image": "/menu/collection/family-bucket.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 85,
+      "category": {
+        "id": 85,
+        "name": "Buckets",
+        "image": "https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 501,
+      "name": "Classic Chicken Shawarma (Peeta Roll)",
+      "description": "Peeta Roll — slow-roasted chicken with garlic sauce and pickles.",
+      "price": 69.0,
+      "image": "/menu/collection/classic-chicken-shawarma-peeta-roll.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 86,
+      "category": {
+        "id": 86,
+        "name": "Shawarma",
+        "image": "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 502,
+      "name": "Hot and Spicy Shawarma (Peeta Roll)",
+      "description": "Peeta Roll — fiery chilli-garlic chicken shawarma wrap.",
+      "price": 79.0,
+      "image": "/menu/collection/hot-and-spicy-shawarma-peeta-roll.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 86,
+      "category": {
+        "id": 86,
+        "name": "Shawarma",
+        "image": "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 503,
+      "name": "Cheesy Shawarma (Peeta Roll)",
+      "description": "Peeta Roll — roasted chicken shawarma loaded with melted cheese.",
+      "price": 99.0,
+      "image": "/menu/collection/cheesy-shawarma-peeta-roll.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 86,
+      "category": {
+        "id": 86,
+        "name": "Shawarma",
+        "image": "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 504,
+      "name": "Peri Peri Shawarma (Peeta Roll)",
+      "description": "Peeta Roll — tender chicken tossed in bold peri peri spice.",
+      "price": 119.0,
+      "image": "/menu/collection/peri-peri-shawarma-peeta-roll.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 86,
+      "category": {
+        "id": 86,
+        "name": "Shawarma",
+        "image": "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 505,
+      "name": "BBQ Shawarma (Peeta Roll)",
+      "description": "Peeta Roll — smoky hickory BBQ chicken wrapped in warm pita.",
+      "price": 129.0,
+      "image": "/menu/collection/bbq-shawarma-peeta-roll.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 86,
+      "category": {
+        "id": 86,
+        "name": "Shawarma",
+        "image": "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 506,
+      "name": "Mexican Cheese Shawarma (Peeta Roll)",
+      "description": "Peeta Roll — salsa, jalapeños, and melted cheese shawarma.",
+      "price": 129.0,
+      "image": "/menu/collection/mexican-cheese-shawarma-peeta-roll.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 86,
+      "category": {
+        "id": 86,
+        "name": "Shawarma",
+        "image": "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 507,
+      "name": "Tandoori Shawarma (Peeta Roll)",
+      "description": "Peeta Roll — tandoori-spiced chicken with mint chutney.",
+      "price": 129.0,
+      "image": "/menu/collection/tandoori-shawarma-peeta-roll.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 86,
+      "category": {
+        "id": 86,
+        "name": "Shawarma",
+        "image": "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 508,
+      "name": "Afgani Shawarma (Peeta Roll)",
+      "description": "Peeta Roll — rich, creamy Afgani-spiced chicken wrap.",
+      "price": 129.0,
+      "image": "/menu/collection/afgani-shawarma-peeta-roll.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 86,
+      "category": {
+        "id": 86,
+        "name": "Shawarma",
+        "image": "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 509,
+      "name": "Classic Chicken Shawarma (Tortilla Roll)",
+      "description": "Tortilla Roll — slow-roasted chicken with garlic sauce in soft tortilla.",
+      "price": 89.0,
+      "image": "/menu/collection/classic-chicken-shawarma-tortilla-roll.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 86,
+      "category": {
+        "id": 86,
+        "name": "Shawarma",
+        "image": "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 510,
+      "name": "Hot and Spicy Shawarma (Tortilla Roll)",
+      "description": "Tortilla Roll — fiery chilli-garlic chicken in soft tortilla.",
+      "price": 99.0,
+      "image": "/menu/collection/hot-and-spicy-shawarma-tortilla-roll.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 86,
+      "category": {
+        "id": 86,
+        "name": "Shawarma",
+        "image": "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 511,
+      "name": "Cheesy Shawarma (Tortilla Roll)",
+      "description": "Tortilla Roll — roasted chicken loaded with melted cheese.",
+      "price": 119.0,
+      "image": "/menu/collection/cheesy-shawarma-tortilla-roll.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 86,
+      "category": {
+        "id": 86,
+        "name": "Shawarma",
+        "image": "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 512,
+      "name": "Peri Peri Shawarma (Tortilla Roll)",
+      "description": "Tortilla Roll — chicken tossed in zesty peri peri spice.",
+      "price": 129.0,
+      "image": "/menu/collection/peri-peri-shawarma-tortilla-roll.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 86,
+      "category": {
+        "id": 86,
+        "name": "Shawarma",
+        "image": "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 513,
+      "name": "BBQ Shawarma (Tortilla Roll)",
+      "description": "Tortilla Roll — smoky BBQ chicken wrapped in warm tortilla.",
+      "price": 129.0,
+      "image": "/menu/collection/bbq-shawarma-tortilla-roll.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 86,
+      "category": {
+        "id": 86,
+        "name": "Shawarma",
+        "image": "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 514,
+      "name": "Mexican Cheese Shawarma (Tortilla Roll)",
+      "description": "Tortilla Roll — jalapeños, salsa, and melted Mexican cheese.",
+      "price": 129.0,
+      "image": "/menu/collection/mexican-cheese-shawarma-tortilla-roll.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 86,
+      "category": {
+        "id": 86,
+        "name": "Shawarma",
+        "image": "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 515,
+      "name": "Tandoori Shawarma (Tortilla Roll)",
+      "description": "Tortilla Roll — tandoori chicken tikka with mint mayo.",
+      "price": 149.0,
+      "image": "/menu/collection/tandoori-shawarma-tortilla-roll.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 86,
+      "category": {
+        "id": 86,
+        "name": "Shawarma",
+        "image": "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 516,
+      "name": "Afgani Shawarma (Tortilla Roll)",
+      "description": "Tortilla Roll — creamy Afgani-marinated chicken tortilla wrap.",
+      "price": 149.0,
+      "image": "/menu/collection/afgani-shawarma-tortilla-roll.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 86,
+      "category": {
+        "id": 86,
+        "name": "Shawarma",
+        "image": "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 517,
+      "name": "Open Shawarma",
+      "description": "Open Shawarma & Salads — deconstructed shawarma platter with pita, fries, and garlic dip.",
+      "price": 149.0,
+      "image": "/menu/collection/open-shawarma.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 86,
+      "category": {
+        "id": 86,
+        "name": "Shawarma",
+        "image": "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 518,
+      "name": "Open Cheesy Shawarma",
+      "description": "Open Shawarma & Salads — open shawarma platter baked with molten cheese.",
+      "price": 169.0,
+      "image": "/menu/collection/open-cheesy-shawarma.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 86,
+      "category": {
+        "id": 86,
+        "name": "Shawarma",
+        "image": "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 519,
+      "name": "Chicken Peri Peri Salad",
+      "description": "Open Shawarma & Salads — fresh greens topped with peri peri chicken.",
+      "price": 159.0,
+      "image": "/menu/collection/chicken-peri-peri-salad.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 86,
+      "category": {
+        "id": 86,
+        "name": "Shawarma",
+        "image": "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 520,
+      "name": "Chicken BBQ Salad",
+      "description": "Open Shawarma & Salads — crisp salad bowl with smoky BBQ chicken.",
+      "price": 159.0,
+      "image": "/menu/collection/chicken-bbq-salad.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 86,
+      "category": {
+        "id": 86,
+        "name": "Shawarma",
+        "image": "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 521,
+      "name": "Chicken Tandoori Salad",
+      "description": "Open Shawarma & Salads — fresh greens with tandoori chicken.",
+      "price": 159.0,
+      "image": "/menu/collection/chicken-tandoori-salad.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 86,
+      "category": {
+        "id": 86,
+        "name": "Shawarma",
+        "image": "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 522,
+      "name": "Extra Cheese (Shawarma Add-On)",
+      "description": "Shawarma Add-On — extra melted cheese.",
+      "price": 20.0,
+      "image": "/menu/collection/extra-cheese-shawarma-add-on.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 86,
+      "category": {
+        "id": 86,
+        "name": "Shawarma",
+        "image": "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 523,
+      "name": "Extra Veggies (Shawarma Add-On)",
+      "description": "Shawarma Add-On — extra fresh crunchy veggies.",
+      "price": 20.0,
+      "image": "/menu/collection/extra-veggies-shawarma-add-on.jpg",
+      "available": true,
+      "isVeg": true,
+      "categoryId": 86,
+      "category": {
+        "id": 86,
+        "name": "Shawarma",
+        "image": "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    },
+    {
+      "id": 524,
+      "name": "Extra Chicken (Shawarma Add-On)",
+      "description": "Shawarma Add-On — extra roasted shawarma chicken.",
+      "price": 30.0,
+      "image": "/menu/collection/extra-chicken-shawarma-add-on.jpg",
+      "available": true,
+      "isVeg": false,
+      "categoryId": 86,
+      "category": {
+        "id": 86,
+        "name": "Shawarma",
+        "image": "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=700&auto=format&fit=crop&q=80",
+        "availableFrom": null,
+        "availableTo": null
+      }
+    }
+  ]
+}

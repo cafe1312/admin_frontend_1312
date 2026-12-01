@@ -76,7 +76,7 @@ export default function Settings() {
         if (categoriesRes.success && categoriesRes.categories) {
           setCategories(categoriesRes.categories);
         }
-      } catch (err) {
+      } catch {
         console.warn('API error, using local defaults');
       } finally {
         setLoading(false);
@@ -230,7 +230,7 @@ export default function Settings() {
         setSuccess(true);
         setTimeout(() => setSuccess(false), 3000);
       }
-    } catch (err) {
+    } catch {
       console.warn('Connection failed, simulating updates successfully locally');
       setSuccess(true);
       setTimeout(() => setSuccess(false), 3000);

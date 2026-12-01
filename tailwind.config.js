@@ -14,6 +14,7 @@ export default {
         },
         background: '#FEFFFB',
         adminDark: '#0E110A',
+        cafeDark: '#0E110A',
         adminCard: '#FFFFFF',
       },
       fontFamily: {

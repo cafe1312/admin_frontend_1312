@@ -30,7 +30,7 @@ export default function Coupons() {
       } else {
         setCoupons(SEED_COUPONS);
       }
-    } catch (err) {
+    } catch {
       console.warn('API error, loading seed coupons');
       setCoupons(SEED_COUPONS);
     } finally {
@@ -80,7 +80,7 @@ export default function Coupons() {
       } else {
         setCoupons(coupons.map((c) => (c.id === coupon.id ? { ...c, active: updatedState } : c)));
       }
-    } catch (err) {
+    } catch {
       setCoupons(coupons.map((c) => (c.id === coupon.id ? { ...c, active: updatedState } : c)));
     }
   };
@@ -94,7 +94,7 @@ export default function Coupons() {
       } else {
         setCoupons(coupons.filter((c) => c.id !== confirmDeleteCoupon.id));
       }
-    } catch (err) {
+    } catch {
       setCoupons(coupons.filter((c) => c.id !== confirmDeleteCoupon.id));
     } finally {
       setConfirmDeleteCoupon(null);

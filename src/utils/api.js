@@ -1,7 +1,15 @@
 const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || `http://${window.location.hostname}:5000/api`;
 
 const api = {
-  getToken: () => localStorage.getItem('1312_admin_token'),
+  getToken: () => {
+    const token = localStorage.getItem('1312_admin_token');
+    if (token === 'mock_jwt_token_for_dashboard') {
+      localStorage.removeItem('1312_admin_token');
+      localStorage.removeItem('1312_admin_user');
+      return null;
+    }
+    return token;
+  },
   
   setToken: (token) => localStorage.setItem('1312_admin_token', token),
   
@@ -38,7 +46,7 @@ const api = {
       headers: api.getHeaders(),
       body: JSON.stringify(body),
     });
-    if (res.status === 401) {
+    if (res.status === 401 && !url.startsWith('/auth/')) {
       api.clearToken();
       window.location.href = '/login';
       return { success: false, message: 'Session expired' };

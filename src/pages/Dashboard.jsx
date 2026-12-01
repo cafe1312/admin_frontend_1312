@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import api from '../utils/api';
+import { loadDashboardData } from '../utils/dashboardData';
 import Spinner from '../components/Spinner';
 import { Line } from 'react-chartjs-2';
 import {
@@ -18,7 +19,6 @@ import {
   ShoppingBag,
   Clock,
   Coffee,
-  CheckCircle,
   BarChart2,
   Download,
   Trash2
@@ -57,36 +57,13 @@ ChartJS.register(
   Filler
 );
 
-const MOCK_STATS = {
-  todaySales: 184.20,
-  todayOrders: 18,
-  pendingOrders: 3,
-  completedOrders: 14,
-  revenue: 2450.80,
-};
-
-const MOCK_POPULAR = [
-  { id: 1, name: 'Cafe Latte', price: 3.80, quantitySold: 42, image: 'https://images.unsplash.com/photo-1541167760496-1628856ab772?w=100&auto=format&fit=crop' },
-  { id: 2, name: '1312 Signature Burger', price: 8.90, quantitySold: 31, image: 'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=100&auto=format&fit=crop' },
-  { id: 3, name: 'Tiramisu Classic', price: 5.50, quantitySold: 28, image: 'https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=100&auto=format&fit=crop' },
-  { id: 4, name: 'Cold Brew Classic', price: 4.00, quantitySold: 24, image: 'https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=100&auto=format&fit=crop' },
-];
-
-const MOCK_CHART = [
-  { label: 'Mon', sales: 240 },
-  { label: 'Tue', sales: 320 },
-  { label: 'Wed', sales: 280 },
-  { label: 'Thu', sales: 420 },
-  { label: 'Fri', sales: 490 },
-  { label: 'Sat', sales: 580 },
-  { label: 'Sun', sales: 620 },
-];
-
 export default function Dashboard() {
   const [stats, setStats] = useState(null);
   const [popularProducts, setPopularProducts] = useState([]);
   const [chartData, setChartData] = useState([]);
   const [loading, setLoading] = useState(true);
+  const [error, setError] = useState('');
+  const [refreshKey, setRefreshKey] = useState(0);
   const [range, setRange] = useState('daily'); // daily, weekly, monthly
 
   const [cleanupModalOpen, setCleanupModalOpen] = useState(false);
@@ -139,18 +116,7 @@ export default function Dashboard() {
       if (res.success) {
         alert(res.message);
         setCleanupModalOpen(false);
-        // Refresh dashboard stats
-        const [statsRes, salesRes] = await Promise.all([
-          api.get('/reports/stats'),
-          api.get(`/reports/sales?range=${range}`)
-        ]);
-        if (statsRes.success) {
-          setStats(statsRes.stats);
-          setPopularProducts(statsRes.popularProducts || MOCK_POPULAR);
-        }
-        if (salesRes.success && salesRes.chartData?.length) {
-          setChartData(salesRes.chartData);
-        }
+        setRefreshKey(key => key + 1);
       } else {
         alert(res.message || 'Failed to clean up database');
       }
@@ -163,41 +129,46 @@ export default function Dashboard() {
   };
 
   useEffect(() => {
+    let active = true;
+    let inFlight = false;
+    setLoading(true);
     async function loadDashboard() {
+      if (inFlight) return;
+      inFlight = true;
       try {
-        const [statsRes, salesRes] = await Promise.all([
-          api.get('/reports/stats'),
-          api.get(`/reports/sales?range=${range}`)
-        ]);
-        
-        if (statsRes.success) {
-          setStats(statsRes.stats);
-          setPopularProducts(statsRes.popularProducts || MOCK_POPULAR);
-        } else {
-          setStats(MOCK_STATS);
-          setPopularProducts(MOCK_POPULAR);
-        }
-
-        if (salesRes.success && salesRes.chartData?.length) {
-          setChartData(salesRes.chartData);
-        } else {
-          setChartData(MOCK_CHART);
-        }
+        const report = await loadDashboardData(api, range);
+        if (!active) return;
+        setStats(report.stats);
+        setPopularProducts(report.popularProducts);
+        setChartData(report.chartData);
+        setError('');
       } catch (err) {
-        console.warn('API error fetching reports, using mocks:', err);
-        setStats(MOCK_STATS);
-        setPopularProducts(MOCK_POPULAR);
-        setChartData(MOCK_CHART);
+        if (!active) return;
+        setStats(null);
+        setPopularProducts([]);
+        setChartData([]);
+        setError(err.message || 'Reports could not be loaded. Please try again.');
       } finally {
-        setLoading(false);
+        inFlight = false;
+        if (active) setLoading(false);
       }
     }
     loadDashboard();
     const interval = setInterval(loadDashboard, 3000);
-    return () => clearInterval(interval);
-  }, [range]);
+    return () => {
+      active = false;
+      clearInterval(interval);
+    };
+  }, [range, refreshKey]);
 
   if (loading) return <Spinner />;
+  if (error) return (
+    <div role="alert" className="space-y-3 rounded-2xl border border-red-200 bg-white p-6 text-cafeDark">
+      <h1 className="font-bold">Reports unavailable</h1>
+      <p className="text-sm">{error}</p>
+      <button onClick={() => setRefreshKey(key => key + 1)} className="rounded-xl bg-primary px-4 py-2 font-bold">Try again</button>
+    </div>
+  );
 
   // Chart setup
   const chartLabels = chartData.map(d => d.label);
@@ -357,7 +328,9 @@ export default function Dashboard() {
           </div>
           
           <div className="h-72 w-full flex-grow">
-            <Line data={data} options={options} />
+            {chartData.length ? <Line data={data} options={options} /> : (
+              <p role="status" className="flex h-full items-center justify-center text-sm text-cafeDark/60">No sales recorded for this period. Choose another period or check back after orders are completed.</p>
+            )}
           </div>
         </div>
 
@@ -369,7 +342,8 @@ export default function Dashboard() {
           </div>
 
           <div className="space-y-4 flex-1 overflow-y-auto max-h-96 pr-1">
-            {popularProducts.map((item, index) => (
+            {popularProducts.length === 0 && <p role="status" className="text-sm text-cafeDark/60">No product sales to display yet.</p>}
+            {popularProducts.map((item) => (
               <div key={item.id} className="flex items-center gap-3">
                 <div className="h-11 w-11 shrink-0 rounded-xl overflow-hidden bg-primary/10">
                   <img src={item.image || 'https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=100&auto=format&fit=crop'} alt={item.name} className="h-full w-full object-cover" />

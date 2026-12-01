@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import api from '../utils/api';
 import Spinner from '../components/Spinner';
-import { Search, User, Phone, Calendar, ShoppingBag, DollarSign, Download, Trash2 } from 'lucide-react';
+import { Search, User, Calendar, Trash2 } from 'lucide-react';
 
 const SEED_CUSTOMERS = [
   { id: 1, name: 'Alice Smith', phone: '+1 456 7890', createdAt: new Date(Date.now() - 30 * 24 * 60 * 60 * 1000).toISOString(), _count: { orders: 5 } },
@@ -25,7 +25,7 @@ export default function Customers() {
       } else {
         setCustomers(SEED_CUSTOMERS);
       }
-    } catch (err) {
+    } catch {
       console.warn('API error, using seed customers');
       setCustomers(SEED_CUSTOMERS);
     } finally {
@@ -55,7 +55,7 @@ export default function Customers() {
           ]
         });
       }
-    } catch (err) {
+    } catch {
       setCustomerDetails({
         ...cust,
         orders: [
@@ -86,7 +86,7 @@ export default function Customers() {
       } else {
         alert(res.message || 'Failed to delete order.');
       }
-    } catch (err) {
+    } catch {
       alert('Error deleting order.');
     }
   };
