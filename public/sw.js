@@ -1,4 +1,4 @@
-const CACHE_NAME = '1312-admin-v1';
+const CACHE_NAME = '1312-admin-v2';
 const APP_SHELL = [
   '/',
   '/manifest.webmanifest',
@@ -45,11 +45,13 @@ self.addEventListener('fetch', (event) => {
     event.respondWith(
       fetch(request)
         .then((res) => {
-          const clone = res.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put(request, clone));
+          if (res && res.ok) {
+            const clone = res.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(request, clone));
+          }
           return res;
         })
-        .catch(() => caches.match('/') || caches.match(request))
+        .catch(async () => (await caches.match(request)) || (await caches.match('/')) || Response.error())
     );
     return;
   }
@@ -65,7 +67,7 @@ self.addEventListener('fetch', (event) => {
           }
           return res;
         })
-        .catch(() => cached);
+        .catch(() => cached || Response.error());
 
       return cached || networkFetch;
     })
